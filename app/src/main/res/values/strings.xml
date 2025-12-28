@@ -12,4 +12,10 @@
     <string name="latte_desc">A tall, mild milk coffee. An espresso with steamed milk.</string>
 
     <string name="coffee_list">Coffee List</string>
+
+    <string name="espresso_title">ESPRESSO</string>
+    <string name="espresso_desc">A concentrated form of coffee served in small, strong shots.</string>
+
+    <string name="cappuccino_title">CAPPUCCINO</string>
+    <string name="cappuccino_desc">Espresso with steamed milk foam, usually served hot.</string>
 </resources>
